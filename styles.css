@@ -1,0 +1,126 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background-color: rgb(255, 255, 255);
+    font-family: 'Bebas Neue', sans-serif;
+}
+
+/* HOME SECTION */
+.hero {
+    background-image: url('buildings.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 500px;
+    color: white;
+    padding: 20px;
+}
+
+.hero h1{
+    font-size: 10em;
+}
+nav {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+}
+
+nav a {
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.hero-content {
+    text-align: center;
+    margin-top: 100px;
+}
+
+.hero h1 {
+    font-size: 250px;
+    margin: 0;
+}
+
+.hero h1 span {
+    color: #e87532;
+}
+
+.hero h2 {
+    color: #e87532;
+    font-size: 30px;
+    margin: 0;
+}
+
+/* CHARACTER SET */
+#characters {
+    background: white;
+    padding: 50px;
+}
+
+.alphabet {
+    font-size: 28px;
+    letter-spacing: 2px;
+}
+
+/* GREAT FOR DISPLAY */
+#display {
+    background: #111;
+    color: white;
+    padding: 60px 30px;
+}
+
+.display-words {
+    display: flex;
+    justify-content: space-around;
+    gap: 15px;
+}
+
+.orange {
+    color: #e87532;
+}
+
+/* DISTINCTIVE BODY COPY */
+#bodycopy {
+    background: white;
+    padding: 60px 30px;
+}
+
+.body-sample {
+    font-size: 25px;
+    line-height: 1.4;
+    max-width: 600px;
+}
+
+/* EFFECTIVE CLUSTERING */
+#clustering {
+    background: #111;
+    color: white;
+    padding: 60px 30px;
+}
+
+.info-grid {
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+}
+
+.info-grid div {
+    border-right: 2px solid white;
+    padding-right: 20px;
+}
+
